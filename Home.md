@@ -1,1 +1,3 @@
-Welcome to the js wiki!
+# JS wiki
+
+[[01.Intro]]
