@@ -27,12 +27,7 @@
   "workspaces": false,
   "file-recovery": true,
   "publish": false,
-<<<<<<< HEAD
-  "sync": false,
+  "sync": true,
   "bases": true,
   "webviewer": false
-=======
-  "sync": true,
-  "bases": true
->>>>>>> fcbb55680376fb464d4c4c5525cbe726c1c3471a
 }

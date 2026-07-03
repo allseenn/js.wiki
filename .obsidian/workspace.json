@@ -171,8 +171,8 @@
             "state": {
               "type": "github-copilot-chat-view",
               "state": {},
-              "icon": "bot-message-square",
-              "title": "Copilot Chat"
+              "icon": "lucide-ghost",
+              "title": "github-copilot-chat-view"
             }
           }
         ],
@@ -193,10 +193,11 @@
       "bases:Создать новую базу": false
     }
   },
-  "active": "24ce18ce81b28b62",
+  "active": "2ebd2a1e7e3da0c4",
   "lastOpenFiles": [
-    "2026-07-01.md",
+    "01.Intro.md",
     "Intro.md",
+    "2026-07-01.md",
     "Home.md"
   ]
 }
