@@ -18,5 +18,9 @@
   "linkStrength": 1,
   "linkDistance": 250,
   "scale": 1,
+<<<<<<< HEAD
   "close": false
+=======
+  "close": true
+>>>>>>> fcbb55680376fb464d4c4c5525cbe726c1c3471a
 }
