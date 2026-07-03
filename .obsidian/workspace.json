@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Intro.md",
+                "file": "Variables.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Intro"
+              "title": "Variables"
             }
           }
         ]
@@ -180,7 +180,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 469.5
+    "width": 469.5,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -195,6 +196,7 @@
   },
   "active": "2ebd2a1e7e3da0c4",
   "lastOpenFiles": [
+    "Variables.md",
     "01.Intro.md",
     "Intro.md",
     "2026-07-01.md",
