@@ -1,16 +1,3 @@
-# Служебная папка Obsidian
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/workspace-desktop.json
-.obsidian/cache/
-.obsidian/snippets/
-.obsidian/themes/
-
-# Исключить папку с плагинами, если вы не хотите, 
-# чтобы настройки плагинов синхронизировались между устройствами.
-# Но обычно её оставляют, чтобы плагины были одинаковыми везде.
-# .obsidian/plugins/
-
-# Стандартные файлы систем
-.DS_Store
-Thumbs.db
+.obsidian/
+.trash/
+.env
