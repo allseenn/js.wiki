@@ -1,6 +1,4 @@
-# JS wiki
-
-Wiki about JavaScript
+# JavaScript
 
 1. [[About JavaScript]]
 2. [[Execution steps]]
