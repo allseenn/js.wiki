@@ -11,10 +11,14 @@
             "id": "28926df6113edfb4",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Граф"
+              "type": "markdown",
+              "state": {
+                "file": "Home.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Home"
             }
           }
         ]
@@ -202,9 +206,14 @@
   },
   "active": "28926df6113edfb4",
   "lastOpenFiles": [
-    "Variables.md",
-    "Operators.md",
+    "Operators/Home.md",
     "Home.md",
+    "Operators.md",
+    "Operators/Operators.md",
+    "Operators/Increments.md",
+    "DataTypes.md",
+    "DataTypes.md",
+    "Variables.md",
     "Execution steps.md",
     "Data types.md",
     "About JavaScript.md",

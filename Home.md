@@ -6,6 +6,6 @@
 
 - [[About JavaScript]]
 - [[Execution steps]]
-- [[Operators]]
+- [[Operators/Home|Operators]]
 - [[Variables]]
 - [[DataTypes]]
