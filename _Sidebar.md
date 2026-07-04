@@ -1,10 +1,10 @@
-- Home
-- JS wiki
-- 01.Lecture
-- About JavaScript
-- DataTypes
-- Execution steps
-- Operators
-  - Operators
-  - Operators Increments
-- Variables
+- [[Home]]
+- [[JS wiki]]
+- [[01.Lecture]]
+- [[About JavaScript]]
+- [[DataTypes]]
+- [[Execution steps]]
+- [[Operators]]
+  - [[Operators]]
+  - [[Operators Increments]]
+- [[Variables]]
