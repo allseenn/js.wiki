@@ -8,4 +8,4 @@
 - [[Execution steps]]
 - [[Operators]]
 - [[Variables]]
-- [[Data types]]
+- [[DataTypes]]
