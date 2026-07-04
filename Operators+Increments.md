@@ -1,4 +1,4 @@
-# Operators/Increments
+# Operators Increments
 
 ## Префиксная инкрементация
 
