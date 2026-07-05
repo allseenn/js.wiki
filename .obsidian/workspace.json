@@ -202,6 +202,8 @@
   },
   "active": "28926df6113edfb4",
   "lastOpenFiles": [
+    "About.md",
+    "10_Lifecycle.md",
     "40_DataTypes.md",
     "31_Increments.md",
     "30_Operators.md",
@@ -209,7 +211,6 @@
     "10_Lifecycles.md",
     "00_About.md",
     "01",
-    "About.md",
     "Operators Increments.md",
     "Operators+Increments.md",
     "Operators!Increments.md",
@@ -227,7 +228,6 @@
     "Home.md",
     "Operators/Operators.md",
     "Operators/Home.md",
-    "Operators/Increments.md",
-    "DataTypes.md"
+    "Operators/Increments.md"
   ]
 }
