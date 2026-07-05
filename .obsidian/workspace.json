@@ -11,14 +11,10 @@
             "id": "28926df6113edfb4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Operators.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Operators"
+              "title": "Новая вкладка"
             }
           }
         ]
@@ -206,10 +202,20 @@
   },
   "active": "28926df6113edfb4",
   "lastOpenFiles": [
+    "20 Variables.md",
+    "10 Lifecycles.md",
+    "40 DataTypes.md",
+    "31 Increments.md",
+    "Operators.md",
+    "30 Operators.md",
+    "20 Lifecycles.md",
+    "10 DataTypes.md",
+    "00 About.md",
+    "Operators Increments.md",
+    "OperatorsIncrements.md",
     "Operators-Increments.md",
     "Increments.md",
     "Operators/Increments.md",
-    "Operators.md",
     "Operators",
     "Lifecycles.md",
     "Variables.md",
@@ -223,16 +229,6 @@
     "20_Variables.md",
     "10_Lifecycles.md",
     "00_About.md",
-    "01",
-    "Operators Increments.md",
-    "Operators+Increments.md",
-    "Operators!Increments.md",
-    "OperatorsIncrements.md",
-    "Operators,Increments.md",
-    "Operators.. Increments.md",
-    "Flow.md",
-    "Operator Increments.md",
-    "Operators_Increments.md",
-    "OperatorssIncrements.md"
+    "01"
   ]
 }

@@ -6,7 +6,7 @@
 
 - -a  (унарный минус)
 - +a  (унарный плюс — приведение к Number)
-- [[./Operators/Increments.md]] a++, ++a
+- [[31 Increments]] a++, ++a
 - a--, --a
 - ...a (rest / spread)
 - ~a  (побитовое NOT)
