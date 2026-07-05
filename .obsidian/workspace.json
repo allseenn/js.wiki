@@ -202,6 +202,8 @@
   },
   "active": "28926df6113edfb4",
   "lastOpenFiles": [
+    "About.md",
+    "Operators Increments.md",
     "Operators+Increments.md",
     "Operators!Increments.md",
     "Operators-Increments.md",
@@ -210,7 +212,6 @@
     "Operators.. Increments.md",
     "Lifecycles.md",
     "Flow.md",
-    "Operators Increments.md",
     "Operator Increments.md",
     "Operators_Increments.md",
     "OperatorssIncrements.md",
@@ -226,7 +227,6 @@
     "Execution steps.md",
     "Data types.md",
     "About JavaScript.md",
-    "01.Intro.md",
-    "Intro.md"
+    "01.Intro.md"
   ]
 }
